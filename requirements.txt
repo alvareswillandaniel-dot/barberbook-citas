@@ -1,2 +1,3 @@
-# Este proyecto utiliza únicamente módulos de la biblioteca estándar de Python 3 (tkinter, sqlite3, datetime).
-# No requiere instalación de paquetes externos vía pip.
+# Librerías estándar incluidas en Python 3.12 (no requieren instalación externa)
+tkinter==8.6
+sqlite3==3.45.3
